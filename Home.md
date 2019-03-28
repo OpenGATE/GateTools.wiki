@@ -22,7 +22,7 @@ One suggestion: prefix all command line tools with 'gate_': **gate_dicom_to_imag
 
 ## first tools to develop
 
-1. gate_image_arithm: perform image to image arithmetic operation. Useful to merge output from several jobs
-2. gate_merge_uncertainty: merge two (several) uncertainty images from DoseActor
-3. gate_image_convert: convert file format (mhd, hdr, dicom), and/or pixel type (float, char etc). 
+1. **gate_image_arithm**: perform image to image arithmetic operation. Useful to merge output from several jobs
+2. **gate_merge_uncertainty**: merge two (several) uncertainty images from DoseActor
+3. **gate_image_convert**: convert file format (mhd, hdr, dicom), and/or pixel type (float, char etc). 
 
