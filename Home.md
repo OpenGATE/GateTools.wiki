@@ -17,3 +17,12 @@ As agreed on a Skype call last week, we start collecting here the list of tools 
 ## Naming issue
 
 For consistency and similar reasons, we could use the same names for classes/functions in Python, except maybe the "clitk" replaced with "py". But some names are just not so good. For instance, **clitkGateSimulation2Dicom** and **clitkImage2DicomDose** are each other's inverse, functionally speaking, it would be good to make that more clear in their names.
+
+One suggestion: prefix all command line tools with 'gate_': **gate_dicom_to_image**, **gate_gamma_index**, **gate_image_to_dicom_dose**, **gate_dicom_dose_to_image** etc. In python, the package will be **import gatetools as gate**, allowing use of function such that **gate.dicom_to_image** etc
+
+## first tools to develop
+
+1. gate_image_arithm: perform image to image arithmetic operation. Useful to merge output from several jobs
+2. gate_merge_uncertainty: merge two (several) uncertainty images from DoseActor
+3. gate_image_convert: convert file format (mhd, hdr, dicom), and/or pixel type (float, char etc). 
+
