@@ -20,7 +20,7 @@ For consistency and similar reasons, we could use the same names for classes/fun
 
 One suggestion: prefix all command line tools with 'gate_': **gate_dicom_to_image**, **gate_gamma_index**, **gate_image_to_dicom_dose**, **gate_dicom_dose_to_image** etc. In python, the package will be **import gatetools as gate**, allowing use of function such that **gate.dicom_to_image** etc
 
-## first tools to develop
+## First tools to develop
 
 1. **gate_image_arithm**: perform image to image arithmetic operation. Useful to merge output from several jobs
 2. **gate_merge_uncertainty**: merge two (several) uncertainty images from DoseActor
